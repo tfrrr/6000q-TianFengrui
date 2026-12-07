@@ -3,8 +3,12 @@
 data/
 # 生成结果图片
 outputs/
-# LoRA 权重与训练快照（大文件）
-checkpoints/
+# LoRA 权重与训练快照（大文件；仅保留最终权重与配置）
+checkpoints/*
+!checkpoints/lora_main/
+checkpoints/lora_main/*
+!checkpoints/lora_main/pytorch_lora_weights.safetensors
+!checkpoints/lora_main/train_config.json
 # 训练日志
 logs/
 # PPT 二进制与渲染产物

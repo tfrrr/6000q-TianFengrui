@@ -1,0 +1,22 @@
+{
+  "run_name": "lora_main",
+  "created_at": "2026-11-25T11:05:13.389524+00:00",
+  "script": "train_text_to_image_lora_sdxl.py",
+  "vars": {
+    "data": "data/facility_images",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "run_name": "lora_main",
+    "resolution": 768,
+    "batch_size": 1,
+    "grad_accum": 4,
+    "steps": 500,
+    "lr": 0.0001,
+    "rank": 16,
+    "mixed_precision": "bf16",
+    "seed": 2026,
+    "checkpointing_steps": 50,
+    "resume": null,
+    "extra": []
+  },
+  "note": "SDXL LoRA, UNet-only, 8GB-VRAM-safe defaults per handoff doc"
+}
