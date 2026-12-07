@@ -1,0 +1,70 @@
+{
+  "version": "2.0",
+  "note": "OFFICIAL test prompts provided by the team on 2026-11-25, used VERBATIM (4 in Traditional Chinese, 6 in English). Categories correspond 1:1 to the 10 ground-truth folders in data/facility_images_fid_ref. 5 images per prompt (seeds derived from base seed). Do NOT modify after baseline generation. v1 (self-drafted English prompts) archived in outputs/_archive/before_v1.",
+  "prompts": [
+    {
+      "id": "P01",
+      "scenario_zh": "電腦室 / 資訊中心",
+      "gt_category": "blue_computer_lab",
+      "prompt": "blue futuristic school computer science lab with dual-screen workstations"
+    },
+    {
+      "id": "P02",
+      "scenario_zh": "科學 / 化學實驗室",
+      "gt_category": "school_science_lab",
+      "prompt": "modern high school chemistry laboratory with fume hoods and clean lab benches"
+    },
+    {
+      "id": "P03",
+      "scenario_zh": "圖書館 / 閱讀自習區",
+      "gt_category": "modern_school_library",
+      "prompt": "bright modern school library with wooden bookshelves, study pods, and natural sunlight"
+    },
+    {
+      "id": "P04",
+      "scenario_zh": "室內體育館",
+      "gt_category": "school_gym_indoor",
+      "prompt": "school indoor gymnasium with wooden flooring, badminton courts, and fitness equipment"
+    },
+    {
+      "id": "P05",
+      "scenario_zh": "標準課室 / 互動教室",
+      "gt_category": "modern_classroom",
+      "prompt": "smart school classroom with modular desks and a large interactive digital whiteboard"
+    },
+    {
+      "id": "P06",
+      "scenario_zh": "大禮堂 / 多功能演講廳",
+      "gt_category": "lecture_hall",
+      "prompt_zh_original": "翻新後的現代化學校多功能演講廳，配有階梯式軟墊座椅與大型 LED 舞台螢幕",
+      "prompt": "renovated modern school multifunctional lecture hall with tiered cushioned seats and a large LED stage screen"
+    },
+    {
+      "id": "P07",
+      "scenario_zh": "學生餐廳 / 休憩中庭",
+      "gt_category": "school_canteen",
+      "prompt_zh_original": "明亮整潔的校園學生餐廳，採用木質長桌與綠色植物隔斷牆設計",
+      "prompt": "bright and clean school student canteen with long wooden tables and green plant partition walls"
+    },
+    {
+      "id": "P08",
+      "scenario_zh": "入口大廳 / 電梯與無障礙走廊",
+      "gt_category": "school_hallway",
+      "prompt": "building new accessible elevators and a bright waiting lobby near the school entrance"
+    },
+    {
+      "id": "P09",
+      "scenario_zh": "音樂教室",
+      "gt_category": "school_music_room",
+      "prompt_zh_original": "明亮的校園音樂教室，配有鋼琴、結他與隔音牆",
+      "prompt": "bright school music classroom with a piano, guitars and soundproof walls"
+    },
+    {
+      "id": "P10",
+      "scenario_zh": "音樂與藝術室",
+      "gt_category": "school_art_studio",
+      "prompt_zh_original": "設計一間採光良好且配有畫架與陶藝工作台的校園視覺藝術教室",
+      "prompt": "a school visual art classroom with good natural lighting, easels and pottery worktables"
+    }
+  ]
+}
